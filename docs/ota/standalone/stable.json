@@ -2,8 +2,8 @@
   "schema_version": 1,
   "channel": "standalone",
   "configuration": "standalone",
-  "tag_name": "v2.3.15",
-  "source_commit": "5811124e296ea060af51fc96bfef14a28a71bfee",
+  "tag_name": "v2.3.16",
+  "source_commit": "b679041d918f422f51c04c59b6f7a141f148abeb",
   "source_mode": "committed",
   "minimum_bridge_protocol": 1,
   "assets": [
@@ -11,41 +11,41 @@
       "name": "findus-sp-esp32-s3-1.28-box.bin",
       "board_id": "sp-esp32-s3-1.28-box",
       "build_board": "sp-esp32-s3-1.28-box",
-      "size": 3675472,
-      "sha256": "7ad193cd7e3cba141f8e26d977faf4eb68bccee8a6ae703285273ba340fc3c7f",
-      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.15/findus-sp-esp32-s3-1.28-box.bin"
+      "size": 3679920,
+      "sha256": "ee2b7e577cc75fae6dae3f5e8357279399699c77cd919888861cf44f0466b6ef",
+      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.16/findus-sp-esp32-s3-1.28-box.bin"
     },
     {
       "name": "findus-sp-esp32-s3-1.54-muma.bin",
       "board_id": "sp-esp32-s3-1.54-muma",
       "build_board": "sp-esp32-s3-1.54-muma",
-      "size": 3652400,
-      "sha256": "81ddb83a3347ac21bd1b7df9a1c8608f85f236b36536ac494efbaffeb0d99f92",
-      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.15/findus-sp-esp32-s3-1.54-muma.bin"
+      "size": 3657040,
+      "sha256": "c965e7ccd37f74abdbb3fd0a56661e5fff5e6a6f4d8a8f670cf830212edb3160",
+      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.16/findus-sp-esp32-s3-1.54-muma.bin"
     },
     {
       "name": "findus-esp32-s3-touch-lcd-1.54.bin",
       "board_id": "esp32-s3-touch-lcd-1.54",
       "build_board": "waveshare/esp32-s3-touch-lcd-1.54",
-      "size": 3711632,
-      "sha256": "3e9be9d7865421fb5f52a2dc64db37987abc8afaeff49a2e5b2f5cb7c98867ed",
-      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.15/findus-esp32-s3-touch-lcd-1.54.bin"
+      "size": 3716240,
+      "sha256": "67fa5dd14b21e5e2579b710b263597785e544baba3288a2faa0ad41d80a74dee",
+      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.16/findus-esp32-s3-touch-lcd-1.54.bin"
     },
     {
       "name": "findus-esp32-s3-findus-adaptive.bin",
       "board_id": "esp32-s3-touch-lcd-1.83",
       "build_board": "waveshare/esp32-s3-findus-adaptive",
-      "size": 3691104,
-      "sha256": "2ec52df784f790d2d404fb4506637d90ea5aee64872a6a730042baacce3b5889",
-      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.15/findus-esp32-s3-findus-adaptive.bin"
+      "size": 3702448,
+      "sha256": "7756ebccab0fbc6ad05cf8eabe6ea39504dea531da36ce414690b56836155969",
+      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.16/findus-esp32-s3-findus-adaptive.bin"
     },
     {
       "name": "findus-esp32-s3-findus-adaptive.bin",
       "board_id": "esp32-s3-touch-amoled-2.16",
       "build_board": "waveshare/esp32-s3-findus-adaptive",
-      "size": 3691104,
-      "sha256": "2ec52df784f790d2d404fb4506637d90ea5aee64872a6a730042baacce3b5889",
-      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.15/findus-esp32-s3-findus-adaptive.bin"
+      "size": 3702448,
+      "sha256": "7756ebccab0fbc6ad05cf8eabe6ea39504dea531da36ce414690b56836155969",
+      "browser_download_url": "https://catellie.github.io/findus-firmware/ota/standalone/v2.3.16/findus-esp32-s3-findus-adaptive.bin"
     }
   ]
 }
