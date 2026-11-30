@@ -1,0 +1,8 @@
+commit=b679041d918f422f51c04c59b6f7a141f148abeb
+source=committed
+source_patch_sha256=none
+board=waveshare/esp32-s3-touch-lcd-1.54
+configuration=standalone
+live_model=models/gemini-3.8-live
+app_bytes=3716240
+app_sha256=67fa5dd14b21e5e2579b710b263597785e544baba3288a2faa0ad41d80a74dee

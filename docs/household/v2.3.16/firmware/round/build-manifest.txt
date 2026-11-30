@@ -1,0 +1,8 @@
+commit=b679041d918f422f51c04c59b6f7a141f148abeb
+source=committed
+source_patch_sha256=none
+board=sp-esp32-s3-1.28-box
+configuration=standalone
+live_model=models/gemini-3.8-live
+app_bytes=3679920
+app_sha256=ee2b7e577cc75fae6dae3f5e8357279399699c77cd919888861cf44f0466b6ef

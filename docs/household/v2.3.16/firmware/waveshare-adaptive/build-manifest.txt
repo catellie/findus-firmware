@@ -1,0 +1,8 @@
+commit=b679041d918f422f51c04c59b6f7a141f148abeb
+source=committed
+source_patch_sha256=none
+board=waveshare/esp32-s3-findus-adaptive
+configuration=standalone
+live_model=models/gemini-3.8-live
+app_bytes=3702448
+app_sha256=7756ebccab0fbc6ad05cf8eabe6ea39504dea531da36ce414690b56836155969

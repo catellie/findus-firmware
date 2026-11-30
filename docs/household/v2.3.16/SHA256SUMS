@@ -1,0 +1,8 @@
+20ebf45f2e711872265aa170dce48bebb8d5d3f9ddb0adfab1ce5755c9411d48  firmware/round/findus-round-factory.bin
+ee2b7e577cc75fae6dae3f5e8357279399699c77cd919888861cf44f0466b6ef  firmware/round/findus-round-ota.bin
+aa8ff85e16904be61e77e9844cf1c2304c5f05ee5f667b27a88eb0f5901a8ce7  firmware/muma-1.54/findus-muma-1.54-factory.bin
+c965e7ccd37f74abdbb3fd0a56661e5fff5e6a6f4d8a8f670cf830212edb3160  firmware/muma-1.54/findus-muma-1.54-ota.bin
+35fd3fd91a155da4721f4270c4ef78404ec207247451395c77e6cc85ba7c7d04  firmware/waveshare-lcd-1.54/findus-waveshare-lcd-1.54-factory.bin
+67fa5dd14b21e5e2579b710b263597785e544baba3288a2faa0ad41d80a74dee  firmware/waveshare-lcd-1.54/findus-waveshare-lcd-1.54-ota.bin
+0f0280dd148b1ac6336e948758914f24b7976401e75fa7fbd3cdf6783cc0244c  firmware/waveshare-adaptive/findus-waveshare-adaptive-factory.bin
+7756ebccab0fbc6ad05cf8eabe6ea39504dea531da36ce414690b56836155969  firmware/waveshare-adaptive/findus-waveshare-adaptive-ota.bin

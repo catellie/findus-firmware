@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "product": "Findus Household Starter Kit",
+  "version": "2.3.16",
+  "source_commit": "b679041d918f422f51c04c59b6f7a141f148abeb",
+  "source_mode": "committed",
+  "configuration": "standalone",
+  "sheet_template_url": "https://docs.google.com/spreadsheets/d/1lVdV5u5hUxVgkZZ4KlsHdFo0BH_kcI4B0WyUQ7ghX-8/copy",
+  "publishable": true,
+  "boards": [
+    {
+      "board_id": "sp-esp32-s3-1.28-box",
+      "runtime_board_id": "sp-esp32-s3-1.28-box",
+      "runtime_board_ids": ["sp-esp32-s3-1.28-box"],
+      "slug": "round",
+      "display_name": "Round 1.28-inch Findus",
+      "chip_family": "ESP32-S3",
+      "support_level": "partial",
+      "qualification": "standalone-factory-boot-qualified-enrollment-required",
+      "factory": {
+        "path": "firmware/round/findus-round-factory.bin",
+        "offset": 0,
+        "bytes": 9719012,
+        "sha256": "20ebf45f2e711872265aa170dce48bebb8d5d3f9ddb0adfab1ce5755c9411d48"
+      },
+      "ota": {
+        "path": "firmware/round/findus-round-ota.bin",
+        "bytes": 3679920,
+        "sha256": "ee2b7e577cc75fae6dae3f5e8357279399699c77cd919888861cf44f0466b6ef"
+      },
+      "web_installer_manifest": "web-installer/round.json"
+    },
+    {
+      "board_id": "sp-esp32-s3-1.54-muma",
+      "runtime_board_id": "sp-esp32-s3-1.54-muma",
+      "runtime_board_ids": ["sp-esp32-s3-1.54-muma"],
+      "slug": "muma-1.54",
+      "display_name": "MUMA 1.54-inch Findus",
+      "chip_family": "ESP32-S3",
+      "support_level": "partial",
+      "qualification": "standalone-physical-validation-partial-display-unavailable",
+      "factory": {
+        "path": "firmware/muma-1.54/findus-muma-1.54-factory.bin",
+        "offset": 0,
+        "bytes": 9719012,
+        "sha256": "aa8ff85e16904be61e77e9844cf1c2304c5f05ee5f667b27a88eb0f5901a8ce7"
+      },
+      "ota": {
+        "path": "firmware/muma-1.54/findus-muma-1.54-ota.bin",
+        "bytes": 3657040,
+        "sha256": "c965e7ccd37f74abdbb3fd0a56661e5fff5e6a6f4d8a8f670cf830212edb3160"
+      },
+      "web_installer_manifest": "web-installer/muma-1.54.json"
+    },
+    {
+      "board_id": "waveshare/esp32-s3-touch-lcd-1.54",
+      "runtime_board_id": "esp32-s3-touch-lcd-1.54",
+      "runtime_board_ids": ["esp32-s3-touch-lcd-1.54"],
+      "slug": "waveshare-lcd-1.54",
+      "display_name": "Waveshare 1.54-inch Findus",
+      "chip_family": "ESP32-S3",
+      "support_level": "probable",
+      "qualification": "standalone-probable-from-generic-managed-validation",
+      "factory": {
+        "path": "firmware/waveshare-lcd-1.54/findus-waveshare-lcd-1.54-factory.bin",
+        "offset": 0,
+        "bytes": 10095384,
+        "sha256": "35fd3fd91a155da4721f4270c4ef78404ec207247451395c77e6cc85ba7c7d04"
+      },
+      "ota": {
+        "path": "firmware/waveshare-lcd-1.54/findus-waveshare-lcd-1.54-ota.bin",
+        "bytes": 3716240,
+        "sha256": "67fa5dd14b21e5e2579b710b263597785e544baba3288a2faa0ad41d80a74dee"
+      },
+      "web_installer_manifest": "web-installer/waveshare-lcd-1.54.json"
+    },
+    {
+      "board_id": "waveshare/esp32-s3-findus-adaptive",
+      "runtime_board_id": "esp32-s3-findus-adaptive",
+      "runtime_board_ids": ["esp32-s3-touch-lcd-1.83", "esp32-s3-touch-amoled-2.16"],
+      "slug": "waveshare-adaptive",
+      "display_name": "Adaptive Waveshare Portrait/AMOLED Findus",
+      "chip_family": "ESP32-S3",
+      "support_level": "verified",
+      "qualification": "standalone-physical-validation-complete",
+      "factory": {
+        "path": "firmware/waveshare-adaptive/findus-waveshare-adaptive-factory.bin",
+        "offset": 0,
+        "bytes": 11927571,
+        "sha256": "0f0280dd148b1ac6336e948758914f24b7976401e75fa7fbd3cdf6783cc0244c"
+      },
+      "ota": {
+        "path": "firmware/waveshare-adaptive/findus-waveshare-adaptive-ota.bin",
+        "bytes": 3702448,
+        "sha256": "7756ebccab0fbc6ad05cf8eabe6ea39504dea531da36ce414690b56836155969"
+      },
+      "web_installer_manifest": "web-installer/waveshare-adaptive.json"
+    }
+  ]
+}
