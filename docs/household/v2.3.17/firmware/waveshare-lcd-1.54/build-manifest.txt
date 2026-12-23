@@ -1,0 +1,10 @@
+commit=ba4722da997a385d6cba95dd3998db735f245b57
+source=committed
+source_patch_sha256=none
+board=waveshare/esp32-s3-touch-lcd-1.54
+configuration=standalone
+spotify_backend=esdk
+esdk_archive_sha256=6c9dc790c38ab43e0919ded258cc52d3bdb7d3b3c9ab907114a3a03653728241
+live_model=models/gemini-3.8-live
+app_bytes=3857104
+app_sha256=b4e41507d51e0bbbc14eabd7a85332014de3c047824fba9e835e5201e9e2f246

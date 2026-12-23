@@ -1,0 +1,10 @@
+commit=ba4722da997a385d6cba95dd3998db735f245b57
+source=committed
+source_patch_sha256=none
+board=sp-esp32-s3-1.28-box
+configuration=standalone
+spotify_backend=esdk
+esdk_archive_sha256=6c9dc790c38ab43e0919ded258cc52d3bdb7d3b3c9ab907114a3a03653728241
+live_model=models/gemini-3.8-live
+app_bytes=3813760
+app_sha256=fbe3d7fd2e6a47f29746794caca23ab42b51e13ce65c170740094ec16e1f63d2
